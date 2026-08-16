@@ -26,7 +26,7 @@ export default function AuthScreen() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>💞 Usly</Text>
+      <Text style={styles.title}>💞 WeSpace</Text>
       <Text style={styles.subtitle}>{mode === "signUp" ? "Create your account" : "Welcome back"}</Text>
 
       {mode === "signUp" && (

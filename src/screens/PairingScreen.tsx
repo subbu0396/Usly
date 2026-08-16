@@ -13,7 +13,7 @@ export default function PairingScreen({ uid }: { uid: string }) {
     try {
       const couple = await createInvite(uid);
       setInviteCode(couple.inviteCode);
-      await Share.share({ message: `Pair with me on Usly 💞 — use invite code: ${couple.inviteCode}` });
+      await Share.share({ message: `Pair with me on WeSpace 💞 — use invite code: ${couple.inviteCode}` });
     } catch (err: any) {
       Alert.alert("Couldn't create invite", err.message ?? String(err));
     } finally {

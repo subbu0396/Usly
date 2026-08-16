@@ -1,4 +1,4 @@
-# Usly — Stage 1
+# WeSpace — Stage 1
 
 Tap an emoji, your partner gets a full-screen "I miss you" / "I love you" alert.
 
@@ -12,8 +12,8 @@ Tap an emoji, your partner gets a full-screen "I miss you" / "I love you" alert.
 ## One-time setup (manual — needs your accounts)
 
 1. **Create a Firebase project** at https://console.firebase.google.com, then in Project Settings:
-   - Add an iOS app with bundle ID `com.usly.app` → download `GoogleService-Info.plist` → place it at the repo root.
-   - Add an Android app with package `com.usly.app` → download `google-services.json` → place it at the repo root.
+   - Add an iOS app with bundle ID `com.wespace.app` → download `GoogleService-Info.plist` → place it at the repo root.
+   - Add an Android app with package `com.wespace.app` → download `google-services.json` → place it at the repo root.
    - Enable **Authentication → Email/Password**, **Firestore Database**, and **Cloud Messaging**.
    - Both files are gitignored — don't commit them.
 
